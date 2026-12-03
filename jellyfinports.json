@@ -1,0 +1,9 @@
+[
+    {
+        "Protocol": "TCP",
+        "Port": 8096,
+        "Ref": "ServerPort",
+        "Name": "Jellyfin Web Port",
+        "Description": "Jellyfin media streaming interface"
+    }
+]
